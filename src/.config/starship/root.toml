@@ -3,7 +3,7 @@ disabled = true
 
 [hostname]
 ssh_only = false
-format = "[$hostname]($style)"
+format = "($style)[$hostname]($style)"
 style = "bold fg:9"
 disabled = false
 

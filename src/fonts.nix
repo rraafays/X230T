@@ -16,6 +16,11 @@
         "Noto Serif CJK SC"
         "DejaVu Serif"
       ];
+      monospace = [
+        "Iosevka"
+        "Sarasa Mono SC"
+        "DejaVu Sans Mono"
+      ];
       emoji = [ "Noto Color Emoji" ];
     };
   };

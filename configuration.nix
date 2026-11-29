@@ -1,16 +1,15 @@
 let
   user = import ./src/user.nix;
-  version = "26.05";
-  home-manager = fetchTarball "https://github.com/nix-community/home-manager/archive/release-${version}.tar.gz";
+  version = "26.11";
 in
 {
   imports = [
     ./hardware-configuration.nix
-    "${home-manager}/nixos"
     ./src/audio.nix
     ./src/desktop.nix
     ./src/editor.nix
     ./src/fonts.nix
+    ./src/git.nix
     ./src/input.nix
     ./src/languages.nix
     ./src/packages.nix
@@ -55,7 +54,7 @@ in
       enable = true;
       channel = "https://channels.nixos.org/nixos-${version}";
       dates = "08:00";
-      operation = "switch";
+      operation = "boot";
       runGarbageCollection = true;
     };
   };
@@ -90,23 +89,6 @@ in
       "networkmanager"
       "wheel"
     ];
-  };
-
-  home-manager = {
-    backupFileExtension = "old";
-    users.${user.name} = {
-      home.stateVersion = version;
-      programs = {
-        git = {
-          enable = true;
-          settings.user = {
-            inherit (user) name email;
-          };
-        };
-        gh.enable = true;
-      };
-    };
-    users.root.home.stateVersion = version;
   };
 
   documentation = {

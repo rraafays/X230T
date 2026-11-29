@@ -1,8 +1,5 @@
 { pkgs, ... }:
 
-let
-  user = import ./user.nix;
-in
 {
   services = {
     displayManager.gdm.enable = true;
@@ -23,9 +20,14 @@ in
     gnome-console
   ];
 
-  home-manager.users.${user.name}.qt = {
+  qt = {
     enable = true;
-    platformTheme.name = "adwaita";
-    style.name = "adwaita";
+    style = "adwaita";
   };
+
+  environment.variables.QT_QPA_PLATFORMTHEME = "adwaita";
+  environment.systemPackages = with pkgs; [
+    qadwaitadecorations
+    qadwaitadecorations-qt6
+  ];
 }

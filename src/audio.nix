@@ -14,7 +14,6 @@ in
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    jack.enable = true;
     extraConfig = {
       pipewire."90-music-low-latency"."context.properties" = {
         "default.clock.rate" = rate;
@@ -33,10 +32,6 @@ in
           "pulse.min.quantum" = frames minQuantum;
           "pulse.max.quantum" = frames maxQuantum;
         };
-      };
-      jack."90-music-low-latency"."jack.properties" = {
-        "node.latency" = frames minQuantum;
-        "node.rate" = "1/${toString rate}";
       };
     };
   };

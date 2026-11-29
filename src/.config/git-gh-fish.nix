@@ -132,7 +132,7 @@ let
 
   loader = ''
     set -g __git_gh_short_names ${namesFishList}
-    set -g __git_gh_short_defs $__fish_config_dir/git-gh-short-defs.inc
+    set -g __git_gh_short_defs ${pkgs.writeText "git-gh-short-defs.fish" defs}
 
     function __git_gh_in_repo
         type -q git
@@ -180,5 +180,5 @@ let
 
 in
 {
-  inherit loader defs;
+  inherit loader;
 }
