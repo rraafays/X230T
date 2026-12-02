@@ -42,12 +42,12 @@ in
     collision
     constrict
     crosspipe
-    cursor-cli
     curtail
     davinci-resolve
     dialect
     eartag
     eyedropper
+    ffmpeg
     firefox
     fragments
     fretboard
