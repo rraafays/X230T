@@ -56,7 +56,6 @@ in
     gnome-mahjongg
     gnome-obfuscate
     gnome-sound-recorder
-    guitarix
     impression
     junction
     lilypond
@@ -67,8 +66,7 @@ in
     rawtherapee
     rockbox-utility
     switcheroo
-    tonelib-gfx
-    tonelib-jam
+    tone3000
     tor-browser
     tuxguitar
     valuta
