@@ -1,3 +1,5 @@
+{ config, ... }:
+
 let
   user = import ./src/user.nix;
   version = "26.11";
@@ -31,6 +33,8 @@ in
       useOSProber = true;
       configurationLimit = 10;
     };
+    extraModulePackages = with config.boot.kernelPackages; [ v4l2loopback ];
+    kernelModules = [ "v412loopback" ];
     kernelParams = [ "threadirqs" ];
   };
 
@@ -87,6 +91,7 @@ in
     description = user.name;
     extraGroups = [
       "networkmanager"
+      "video"
       "wheel"
     ];
   };

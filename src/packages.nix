@@ -73,6 +73,7 @@ in
     tuxguitar
     valuta
     video-trimmer
+    webcamize
     wechat
     zathura
   ];
