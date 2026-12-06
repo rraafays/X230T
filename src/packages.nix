@@ -67,6 +67,7 @@ in
     rawtherapee
     rockbox-utility
     switcheroo
+    tone3000
     tonelib-gfx
     tonelib-jam
     tor-browser
