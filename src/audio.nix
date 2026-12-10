@@ -1,7 +1,7 @@
 let
   user = import ./user.nix;
   rate = 48000;
-  quantum = 256;
+  quantum = 64;
   minQuantum = 32;
   maxQuantum = 2048;
   frames = n: "${toString n}/${toString rate}";
