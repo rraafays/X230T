@@ -58,7 +58,7 @@ in
       enable = true;
       channel = "https://channels.nixos.org/nixos-${version}";
       dates = "08:00";
-      operation = "boot";
+      operation = "switch";
       runGarbageCollection = true;
     };
   };
