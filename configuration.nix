@@ -29,14 +29,10 @@ in
   boot = {
     loader.grub = {
       enable = true;
-      efiSupport = true;
+      efiSupport = false;
       device = "nodev";
       useOSProber = true;
       configurationLimit = 10;
-    };
-    loader.efi = {
-      efiSysMountPoint = "/boot";
-      canTouchEfiVariables = true;
     };
     extraModulePackages = with config.boot.kernelPackages; [ v4l2loopback ];
     kernelModules = [ "v4l2loopback" ];
