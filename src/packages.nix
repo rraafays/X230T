@@ -49,7 +49,6 @@ in
     eyedropper
     ffmpeg
     firefox
-    fragments
     fretboard
     gimp3
     gnome-boxes
@@ -68,6 +67,7 @@ in
     switcheroo
     tone3000
     tor-browser
+    transmission_4-gtk
     tuxguitar
     valuta
     video-trimmer
