@@ -17,6 +17,7 @@ in
 {
   environment.systemPackages = with pkgs; [
     btop
+    coreutils-full
     duf
     dust
     fd
