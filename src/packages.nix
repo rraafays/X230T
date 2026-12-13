@@ -58,7 +58,6 @@ in
     gnome-sound-recorder
     impression
     junction
-    lilypond
     mpv
     multiplex
     paper-clip
@@ -75,5 +74,6 @@ in
     webcamize
     wechat
     zathura
+    musescore
   ];
 }
