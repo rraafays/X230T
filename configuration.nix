@@ -32,7 +32,7 @@ in
       efiSupport = false;
       device = "nodev";
       useOSProber = true;
-      configurationLimit = 10;
+      configurationLimit = 3;
     };
     extraModulePackages = with config.boot.kernelPackages; [ v4l2loopback ];
     kernelModules = [ "v4l2loopback" ];
