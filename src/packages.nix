@@ -59,6 +59,7 @@ in
     gyroflow
     impression
     junction
+    librewolf
     mpv
     multiplex
     musescore
