@@ -41,8 +41,9 @@ in
       l = "lsd";
       la = "lsd -a";
       ll = "lsd -l";
-      lla = "lsd -la";
+      lr = "lsd -l --sort=time";
       lt = "lsd -l --total-size";
+      lla = "lsd -la";
       dir = "lsd";
       vdir = "lsd -l";
       tree = "lsd --tree";
