@@ -56,10 +56,12 @@ in
     gnome-mahjongg
     gnome-obfuscate
     gnome-sound-recorder
+    gyroflow
     impression
     junction
     mpv
     multiplex
+    musescore
     paper-clip
     pika-backup
     rawtherapee
@@ -74,6 +76,5 @@ in
     webcamize
     wechat
     zathura
-    musescore
   ];
 }
