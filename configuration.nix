@@ -1,4 +1,4 @@
-{ config, ... }:
+{ pkgs, config, ... }:
 
 let
   user = import ./src/user.nix;
@@ -22,8 +22,21 @@ in
 
   environment.sessionVariables = {
     GOPATH = "$HOME/.go";
-    MESA_GL_VERSION_OVERRIDE = "4.3";
-    MESA_GLSL_VERSION_OVERRIDE = "430";
+    #MESA_GL_VERSION_OVERRIDE = "4.3";
+    #MESA_GLSL_VERSION_OVERRIDE = "430";
+    LIBVA_DRIVER_NAME = "iHD";
+  };
+
+  hardware = {
+    enableRedistributableFirmware = true;
+    graphics = {
+      enable = true;
+      extraPackages = with pkgs; [
+        intel-media-driver
+        vpl-gpu-rt
+        intel-compute-runtime
+      ];
+    };
   };
 
   boot = {
@@ -36,7 +49,7 @@ in
     };
     extraModulePackages = with config.boot.kernelPackages; [ v4l2loopback ];
     kernelModules = [ "v4l2loopback" ];
-    kernelParams = [ "threadirqs" ];
+    kernelParams = [ "threadirqs" "i915.enable_guc=3" ];
   };
 
   networking = {
