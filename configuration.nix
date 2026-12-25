@@ -24,7 +24,7 @@ in
     GOPATH = "$HOME/.go";
     #MESA_GL_VERSION_OVERRIDE = "4.3";
     #MESA_GLSL_VERSION_OVERRIDE = "430";
-    LIBVA_DRIVER_NAME = "iHD";
+    LIBVA_DRIVER_NAME = "i965";
   };
 
   hardware = {
@@ -32,9 +32,7 @@ in
     graphics = {
       enable = true;
       extraPackages = with pkgs; [
-        intel-media-driver
-        vpl-gpu-rt
-        intel-compute-runtime
+        intel-vaapi-driver
       ];
     };
   };
@@ -49,7 +47,7 @@ in
     };
     extraModulePackages = with config.boot.kernelPackages; [ v4l2loopback ];
     kernelModules = [ "v4l2loopback" ];
-    kernelParams = [ "threadirqs" "i915.enable_guc=3" ];
+    kernelParams = [ "threadirqs" "i915.enable_fbc=1" "i915.fastboot=1" ];
   };
 
   networking = {
@@ -65,7 +63,7 @@ in
 
   nix.settings.auto-optimise-store = true;
   nixpkgs.config.allowUnfree = true;
-  powerManagement.cpuFreqGovernor = "performance";
+  powerManagement.cpuFreqGovernor = "schedutil";
   system = {
     stateVersion = version;
     autoUpgrade = {
