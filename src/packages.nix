@@ -39,7 +39,6 @@ in
     blanket
     bottles
     carla
-    cine
     collision
     constrict
     crosspipe
