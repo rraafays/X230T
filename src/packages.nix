@@ -48,7 +48,6 @@ in
     eartag
     eyedropper
     ffmpeg
-    firefox
     fretboard
     gimp3
     gnome-boxes
