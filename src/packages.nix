@@ -66,6 +66,7 @@ in
     pika-backup
     rawtherapee
     rockbox-utility
+    sc-controller
     switcheroo
     tone3000
     tor-browser
@@ -74,7 +75,6 @@ in
     valuta
     video-trimmer
     webcamize
-    wechat
     zathura
   ];
 }
