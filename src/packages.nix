@@ -69,7 +69,6 @@ in
     switcheroo
     tone3000
     tor-browser
-    transmission_4-gtk
     transmission_4-qt
     tuxguitar
     valuta
