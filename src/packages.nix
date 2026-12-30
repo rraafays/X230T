@@ -57,7 +57,7 @@ in
     gyroflow
     impression
     junction
-    libreoffice
+    libreoffice-qt
     librewolf
     mpv
     multiplex
